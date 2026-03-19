@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi there, I'm Maria Dimaridou 👋
 
-<!--
-**dimmar127-prog/dimmar127-prog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Mathematician 🧮 | MSc Data Science Student 📊 
 
-Here are some ideas to get you started:
+I'm a mathematician transitioning into Data Science, passionate about bridging the gap between rigorous theoretical foundations and scalable machine learning. I specialize in understanding the "why" behind algorithms, building models from first principles, and extracting concrete insights from complex data.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔭 About Me
+* 🎓 Currently pursuing my MSc in Data Science at **International Hellenic University**.
+* 📐 BSc in Mathematics from **Aristotle University of Thessaloniki**, focusing on applied mathematics.
+* 🌱 Currently exploring Machine Learning.
+* 🎯 Looking to collaborate on open-source ML projects, data engineering pipelines.
+
+## 🛠️ Tech Stack & Tools
+
+* **Languages:** Python, SQL, R
+* **Machine Learning & AI:** PyTorch, TensorFlow, Scikit-Learn, XGBoost
+* **Data Processing & EDA:** Pandas, NumPy, Matplotlib, Seaborn
+* **Math & Stats:** Statistical Inference, Optimization, LaTeX
+
+## 🚀 Featured Projects
+
+| Project | Description | Tools Used |
+|---------|-------------|------------|
+| **[Wine Quality Prediction](https://github.com/dimmar127-prog/wine-quality-prediction)** | Predicting wine quality scores using Random Forest and analyzing non-linear feature interactions. | `Python`, `Scikit-Learn`, `Pandas` |
+| **[House Price Prediction & PCA](https://github.com/dimmar127-prog/house-price-regression-pca)** | Predicting house prices using regression models and evaluating the impact of PCA dimensionality reduction with 5-fold CV. | `Python`, `Scikit-Learn`, `PCA` |
+| **[Student Performance Analysis](https://github.com/dimmar127-prog/student-performance-statistical-analysis)** | Rigorous statistical analysis, hypothesis testing, and multiple linear regression on student academic metrics. | `R`, `tidyverse`, `rstatix` |
+
+## 📫 Let's Connect!
+* **LinkedIn:** [Maria Dimaridou](https://www.linkedin.com/in/maria-dimaridou-6a1986355/)
+* **Email:** [dimmar127@gmail.com](mailto:dimmar127@gmail.com)
+
+---
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=dimmar127-prog&show_icons=true&theme=radical" alt="GitHub Stats" />
+</div>
