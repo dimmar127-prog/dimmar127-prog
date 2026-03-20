@@ -24,7 +24,7 @@ I'm a mathematician transitioning into Data Science, passionate about bridging t
 | **[Wine Quality Prediction](https://github.com/dimmar127-prog/wine-quality-prediction)** | Predicting wine quality scores using Random Forest and analyzing non-linear feature interactions. | `Python`, `Scikit-Learn`, `Pandas` |
 | **[House Price Prediction & PCA](https://github.com/dimmar127-prog/house-price-regression-pca)** | Predicting house prices using regression models and evaluating the impact of PCA dimensionality reduction with 5-fold CV. | `Python`, `Scikit-Learn`, `PCA` |
 | **[Student Performance Analysis](https://github.com/dimmar127-prog/student-performance-statistical-analysis)** | Rigorous statistical analysis, hypothesis testing, and multiple linear regression on student academic metrics. | `R`, `tidyverse`, `rstatix` |
-
+| **[Football League Database](https://github.com/dimmar127-prog/football-league-sql-database)** | End-to-end operational database design (OLTP) and Data Warehouse transformation (Snowflake Schema & Fact Constellation) for analytical reporting. | `SQL`, `Data Warehousing`, `Database Design` |
 ## 📫 Let's Connect!
 * **LinkedIn:** [Maria Dimaridou](https://www.linkedin.com/in/maria-dimaridou-6a1986355/)
 * **Email:** [dimmar127@gmail.com](mailto:dimmar127@gmail.com)
